@@ -1,0 +1,216 @@
+{
+  "analysis_date": "2025-08-03T01:04:29.523856",
+  "compound_scores": {
+    "cannabinoids:Generic": 100,
+    "cannabinoids:CBC": 100,
+    "cannabinoids:Anandamide": 78.8,
+    "cannabinoids:CBD": 72.79075337225312,
+    "cannabinoids:THCA": 70.4,
+    "flavonoids:Generic": 62.65196059714864,
+    "cannabinoids:WIN55212": 51.807356834934374,
+    "cannabinoids:JWH": 51.327575434653056,
+    "cannabinoids:THC": 48.937778534574775,
+    "flavonoids:Quercetin": 46.48970981569235,
+    "cannabinoids:2-AG": 42.839389973870226,
+    "other_natural:Curcumin": 39.152340736205886,
+    "flavonoids:Catechin": 38.01627269993273,
+    "flavonoids:Apigenin": 37.128870947703746,
+    "other_natural:Thymoquinone": 36.93984298829652,
+    "flavonoids:Anthocyanin": 36.56929458059656,
+    "terpenes:Caryophyllene": 36.10194253975862,
+    "flavonoids:Naringenin": 33.94112549695428,
+    "flavonoids:Luteolin": 33.64152321477918,
+    "other_natural:Resveratrol": 32.095426328132376,
+    "terpenes:Humulene": 30.250000000000004,
+    "other_natural:Etoposide": 29.576910771641632,
+    "flavonoids:Rutin": 29.371234907643906,
+    "other_natural:Berberine": 29.25241363894104,
+    "terpenes:Generic": 28.950663869098726,
+    "other_natural:Camptothecin": 28.174693136453737,
+    "terpenes:Eucalyptol": 26.756920600098958,
+    "flavonoids:Kaempferol": 25.05219813866534,
+    "other_natural:Paclitaxel": 22.130932692007853,
+    "terpenes:Terpineol": 21.389980130893065,
+    "terpenes:Linalool": 21.106436616981718,
+    "terpenes:Limonene": 19.555555555555557,
+    "terpenes:Camphene": 15.4,
+    "other_natural:Artemisinin": 14.866769431632864,
+    "cannabinoids:CP55940": 14.189276075810051,
+    "other_natural:Vincristine": 12.610070931160099,
+    "terpenes:Pinene": 12.50841349505465,
+    "flavonoids:Myricetin": 12.0,
+    "cannabinoids:CBN": 11.631906550518707,
+    "cannabinoids:CBG": 9.968914648007537,
+    "flavonoids:Hesperidin": 0,
+    "terpenes:Geraniol": 0,
+    "terpenes:Myrcene": 0,
+    "terpenes:Borneol": 0,
+    "terpenes:Bisabolol": 0,
+    "terpenes:Ocimene": 0
+  },
+  "confidence_intervals": {
+    "cannabinoids:Generic": {
+      "score": 100,
+      "ci_lower": 90.8703845993151,
+      "ci_upper": 109.55831171353098
+    },
+    "cannabinoids:CBC": {
+      "score": 100,
+      "ci_lower": 90.49721263294086,
+      "ci_upper": 110.27120683923482
+    },
+    "cannabinoids:Anandamide": {
+      "score": 78.8,
+      "ci_lower": 70.74262364704575,
+      "ci_upper": 85.74242398789164
+    },
+    "cannabinoids:CBD": {
+      "score": 72.79075337225312,
+      "ci_lower": 65.38825234823157,
+      "ci_upper": 80.49332004879436
+    },
+    "cannabinoids:THCA": {
+      "score": 70.4,
+      "ci_lower": 63.18231025128088,
+      "ci_upper": 77.28699160849484
+    },
+    "flavonoids:Generic": {
+      "score": 62.65196059714864,
+      "ci_lower": 56.43814250410235,
+      "ci_upper": 68.58446137316152
+    },
+    "cannabinoids:WIN55212": {
+      "score": 51.807356834934374,
+      "ci_lower": 46.83707385558524,
+      "ci_upper": 57.15763546494906
+    },
+    "cannabinoids:JWH": {
+      "score": 51.327575434653056,
+      "ci_lower": 46.43246479721215,
+      "ci_upper": 56.61823940683602
+    },
+    "cannabinoids:THC": {
+      "score": 48.937778534574775,
+      "ci_lower": 43.82663566349949,
+      "ci_upper": 53.34474539397842
+    },
+    "flavonoids:Quercetin": {
+      "score": 46.48970981569235,
+      "ci_lower": 42.153287984924084,
+      "ci_upper": 50.97408223540064
+    },
+    "cannabinoids:2-AG": {
+      "score": 42.839389973870226,
+      "ci_lower": 38.75030376733329,
+      "ci_upper": 47.09725949133674
+    },
+    "other_natural:Curcumin": {
+      "score": 39.152340736205886,
+      "ci_lower": 35.25833552261337,
+      "ci_upper": 42.837273655728744
+    },
+    "flavonoids:Catechin": {
+      "score": 38.01627269993273,
+      "ci_lower": 34.31137660558642,
+      "ci_upper": 41.74153945003203
+    },
+    "flavonoids:Apigenin": {
+      "score": 37.128870947703746,
+      "ci_lower": 33.304986393045525,
+      "ci_upper": 40.53307894304683
+    },
+    "other_natural:Thymoquinone": {
+      "score": 36.93984298829652,
+      "ci_lower": 33.27091373780455,
+      "ci_upper": 40.36158902593895
+    },
+    "flavonoids:Anthocyanin": {
+      "score": 36.56929458059656,
+      "ci_lower": 32.693408892465165,
+      "ci_upper": 40.071165455635125
+    },
+    "terpenes:Caryophyllene": {
+      "score": 36.10194253975862,
+      "ci_lower": 32.50911859429015,
+      "ci_upper": 39.45687100913032
+    },
+    "flavonoids:Naringenin": {
+      "score": 33.94112549695428,
+      "ci_lower": 30.833816959725535,
+      "ci_upper": 37.340365096815944
+    },
+    "flavonoids:Luteolin": {
+      "score": 33.64152321477918,
+      "ci_lower": 30.262036342091978,
+      "ci_upper": 36.68892183621594
+    },
+    "other_natural:Resveratrol": {
+      "score": 32.095426328132376,
+      "ci_lower": 28.8154406943099,
+      "ci_upper": 35.30132913187779
+    }
+  },
+  "top_15_compounds": [
+    [
+      "cannabinoids:Generic",
+      100
+    ],
+    [
+      "cannabinoids:CBC",
+      100
+    ],
+    [
+      "cannabinoids:Anandamide",
+      78.8
+    ],
+    [
+      "cannabinoids:CBD",
+      72.79075337225312
+    ],
+    [
+      "cannabinoids:THCA",
+      70.4
+    ],
+    [
+      "flavonoids:Generic",
+      62.65196059714864
+    ],
+    [
+      "cannabinoids:WIN55212",
+      51.807356834934374
+    ],
+    [
+      "cannabinoids:JWH",
+      51.327575434653056
+    ],
+    [
+      "cannabinoids:THC",
+      48.937778534574775
+    ],
+    [
+      "flavonoids:Quercetin",
+      46.48970981569235
+    ],
+    [
+      "cannabinoids:2-AG",
+      42.839389973870226
+    ],
+    [
+      "other_natural:Curcumin",
+      39.152340736205886
+    ],
+    [
+      "flavonoids:Catechin",
+      38.01627269993273
+    ],
+    [
+      "flavonoids:Apigenin",
+      37.128870947703746
+    ],
+    [
+      "other_natural:Thymoquinone",
+      36.93984298829652
+    ]
+  ],
+  "methodology": "CTFBAM v2.3 as per manuscript"
+}
